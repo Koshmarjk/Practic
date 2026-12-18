@@ -3,8 +3,7 @@
 :root {
   // base
   --font-family:"Segoe UI", system-ui, sans-serif;;
-  --content-width: 1170px;
-  --container-offset: 5px;
+  --container-offset: 0px;
   --container-width: calc(100% - 120px);;
     @media (max-width: 768px){
       --container-width: calc(100% - 60px);

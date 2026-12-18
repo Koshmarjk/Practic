@@ -3,7 +3,8 @@
 .header {
     background: $dark-color ;
     height: 80px;
-
+    position: absolute;
+    width: 100%;
   .container {
     display: flex;
     align-items: center;
@@ -11,12 +12,12 @@
     height: 100%;
   }
   &__logo {
-    width: 80px;
+    width: 70px;
     display: flex;
     align-items: center;
     text-decoration: none;
     color: white;
-    font-size: 33px;
+    font-size: 42px;
     font-weight: 500;
   }
   &__list {
@@ -38,12 +39,12 @@
   &__nav {
     @include small-tablet {
       position: fixed;
-      top: 70px;
+      top: 80px;
       right: -100%;
       width: 80%;
       max-width: 300px;
       height: calc(100vh - 70px);
-      background: #fff;
+      background: $primary-color;
       transition: right 0.4s ease;
       box-shadow: -2px 0 10px rgba(0,0,0,0.1);
 
