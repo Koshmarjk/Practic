@@ -1,6 +1,9 @@
+@import url(../main.scss);
+// ваш код
 .header {
-    background: #ffeded;
-    height: 70px;
+    background: $dark-color ;
+    height: 80px;
+
   .container {
     display: flex;
     align-items: center;
@@ -8,10 +11,13 @@
     height: 100%;
   }
   &__logo {
-    font-size: 1.5rem;
-    font-weight: 700;
+    width: 80px;
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    color: #000;
+    color: white;
+    font-size: 33px;
+    font-weight: 500;
   }
   &__list {
     display: flex;
@@ -22,11 +28,11 @@
   }
   &__link {
     text-decoration: none;
-    color: #333;
+    color: #fff;
     font-weight: 500;
     transition: color 0.2s;
     &:hover {
-      color: #ff6b35;
+      color: $primary-hover;
     }
   }
   &__nav {
